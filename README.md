@@ -24,8 +24,3 @@ npm run dev
 ```
 
 Open the app at http://localhost:5173
-
-## Notes
-- Update CORS in `main.py` to restrict origins in production.
-- Extend SUPPORTED_LANGS as required.
-- Replace dummy data with your LLM call and map to the `Insight` model.
